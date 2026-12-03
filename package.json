@@ -83,7 +83,7 @@
     "@vitest/ui": "5.1.2",
     "autocorrect-node": "2.14.0",
     "concurrently": "10.1.0",
-    "cspell": "10.6.0",
+    "cspell": "10.7.0",
     "husky": "9.1.7",
     "knip": "6.50.0",
     "lint-staged": "17.6.3",
