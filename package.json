@@ -65,7 +65,7 @@
   "dependencies": {
     "commander": "15.1.0",
     "fs-extra": "11.4.1",
-    "json2md": "2.0.3",
+    "json2md": "2.0.4",
     "remark": "15.0.1",
     "remark-toc": "9.0.0",
     "zod": "4.6.7"
@@ -85,7 +85,7 @@
     "concurrently": "10.1.0",
     "cspell": "10.7.0",
     "husky": "9.1.7",
-    "knip": "6.51.0",
+    "knip": "6.51.1",
     "lint-staged": "17.6.3",
     "markdownlint-cli": "0.50.1",
     "npm-check-updates": "23.1.1",
