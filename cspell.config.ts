@@ -12,6 +12,7 @@ export default defineConfig({
     'vercel',
     // Docker
     'buildx',
+    'dockerhub',
     // files
     '.autocorrectignore',
     '.autocorrectrc',
@@ -25,8 +26,10 @@ export default defineConfig({
     'signoff',
     // glossary
     'cooldown',
+    'mece',
     'navs',
     'preid',
+    'ssot',
     // nginx
     'proxied',
     // npm
@@ -36,6 +39,7 @@ export default defineConfig({
     'corepack',
     'cssnano',
     'deepmerge',
+    'envinfo',
     'immer',
     'mantine',
     'markdownlint',
